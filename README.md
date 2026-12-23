@@ -16,12 +16,14 @@ Training-free activity recognition (sleeping / awake / playing / crying), one-se
 
 ## Files
 ```
-smart_baby_monitor.ipynb      # full pipeline (Colab, T4 GPU), demo cell outputs cleared
-VLM_Baby_Monitor_slides.pdf   # demo-day slides
-fig_*.pdf, make_figs.py       # report figures and the script that draws them
-results/split_4classes.csv    # exact tuning/test split of the images
-results/                      # CSV outputs of the final run (20261210_075451)
-requirements.txt              # library versions of the final run
+smart_baby_monitor.ipynb          # full pipeline (Colab, T4 GPU), Dec 10 run behind all reported results
+smart_baby_monitor_project.ipynb  # cleaned-up code, rerun Dec 21; some LLaVA results differ slightly
+VLM_Baby_Monitor_slides.pdf       # demo-day slides
+fig_*.pdf                         # report figures
+make_figs.py                      # draws the figures, except fig_perclasss.pdf and the current fig_tradeoff.pdf
+results/split_4classes.csv        # exact tuning/test split of the images
+results/                          # CSV outputs of the Dec 10 run (20261210_075451)
+requirements.txt                  # library versions of the Dec 10 run
 ```
 
 ## How to run
@@ -33,5 +35,3 @@ Software: PyTorch 2.14.1, Transformers 5.24.1, bitsandbytes 0.50.2, Tesla T4 (15
 
 ## Data and licensing
 Images were collected from public web sources (Pexels, TikTok, YouTube) and videos mostly from Pexels, for non-commercial academic evaluation. Media files are not redistributed here. ESC-50 is downloaded from its official repository by the notebook.
-
-
